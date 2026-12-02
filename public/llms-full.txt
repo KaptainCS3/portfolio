@@ -1,0 +1,72 @@
+# Leonard Appelgryn
+
+> Portfolio of Mbi Enow Leonard Appelgryn (KaptainCS3), a Full Stack Software Engineer specializing in Next.js, React and TypeScript, based in Cameroon.
+
+Leonard builds production web and mobile applications: travel booking platforms, secure healthcare imaging and enterprise front ends. The site is a single-page desktop-style portfolio showing his projects, skills, work experience and resume.
+
+## Pages
+
+- [Portfolio home](https://kaptaincs3.dev): Projects, skills, experience, education and resume.
+- [Resume (PDF)](https://kaptaincs3.dev/resume.pdf)
+- [GitHub](https://github.com/kaptaincs3)
+- [LinkedIn](https://linkedin.com/in/leonard-appelgryn)
+
+# Content of https://kaptaincs3.dev
+
+## About
+
+Leonard Appelgryn, Full Stack Software Engineer (KaptainCS3).
+Education: B.Eng Computer Engineering, University of Buea, Buea, Cameroon.
+Languages: JavaScript / TypeScript, SQL, HTML5, CSS3, Python.
+Tools: React, Next.js, React Native, Redux, Tailwind CSS, AWS, Zustand, Expo, React Query, Prisma, PostgreSQL, Zod, Redis.
+Version control: Git. Project management: ClickUp, Trello, Notion. Communication: Slack, Discord.
+Currently learning: Go, AWS, Cloud Architecture.
+
+## Experience
+
+### Full Stack Engineer, Global Bush Travel (Douala / Buea, Cameroon), Nov 2025 - Present
+- Engineered 8 end-to-end booking modules (flights, hotels, transfers, car rentals, airport lounge, e-SIM, insurance, visa) on a production Next.js 16 platform.
+- Architected advanced Programmatic SEO (pSEO) systems handling hundreds of localized landing pages.
+- Developed custom middleware proxy layers for enhanced security, rate limiting, and bot filtering.
+- Lead developer for the car rental and hotel search result UI optimizations.
+Tech: TypeScript, Next.js, Tailwind CSS, Zustand, React Query, Prisma, PostgreSQL, Redis, Zod.
+
+### Mobile Dev Intern, OneMarket (Douala, Cameroon), Aug 2025 - Oct 2025
+- Implemented a user feedback/chat system, increasing user engagement by 20%.
+- Fixed UI and crash bugs, reducing crash reports by 10%.
+- Streamlined admin-user feedback loop, cutting average response time by 5%.
+Tech: JavaScript, React, React Native, Redux, Expo.
+
+### FrontEnd Engineer, Tech Chantier (Buea, Cameroon), Oct 2023 - Feb 2025
+- Enhanced and deployed a POS web app, boosting sales by 25%, user satisfaction by 30%, and reducing operational costs by 15%.
+- Optimized transactions by 50% and cut bug reports by 60% through rigorous testing.
+- Executed a receipt module, reducing checkout time by 40% and improving transaction accuracy by 25%.
+- Developed a digital platform connecting donors with those in need, increasing successful donations by 30% and donor-recipient connections by 50%.
+Tech: JavaScript, TypeScript, React, Next.js, React Native, Redux, Zustand, Expo, Tailwind CSS.
+
+### FrontEnd Lead, ProGuide (Buea, Cameroon), May 2023 - Jan 2025
+- Led frontend development, integrating gamified lessons and AI-driven recommendations, resulting in a 60% increase in student engagement and a 35% boost in course completion rates.
+- Applied AI-powered insights for personalized assessments, leading to a 50% reduction in grading time and a 30% improvement in student performance.
+- Developed a Progressive Web App (PWA) for offline access, cutting load times by 50%, reducing bounce rates by 30%, and increasing user retention by 45%.
+Tech: TypeScript, Next.js, Tailwind CSS, Zod, Redux.
+
+## Projects
+
+### Global Bush Travel (Nov 2025 - Present)
+Architected and led the development of a unified travel ecosystem in Central Africa. Engineered 8 end-to-end booking modules (Flights, Hotels, Car Rentals, etc.) on a production platform handling thousands of monthly sessions. Built custom middleware for rate limiting and bot filtering, ensuring zero price tampering and high-availability.
+Tech: Next.js 16, TypeScript, Tailwind CSS, Prisma, PostgreSQL, Redis, Zustand.
+Highlights listed on the site: 8 Booking Modules, Zero Price Tampering, 99.9% Uptime, 50+ Micro-components.
+
+### Secure Image System (2025)
+A healthcare-focused image management platform designed for extreme privacy and security. Implemented Role-Based Access Control (RBAC) and end-to-end encryption for sensitive medical records. Optimized image synchronization across mobile and web interfaces with low-latency encryption/decryption cycles.
+Tech: Flutter, TypeScript, Node.js, Express.js, MySQL, AES-256.
+Source: https://github.com/KaptainCS3/secure-image-management-application
+
+## Skills (as listed on the site)
+
+- Core Engines: Next.js 16 (App Router), React 19, TypeScript, Zustand, Vite / Webpack, Module Federation.
+- Backend & Architecture: Node.js / Express, Prisma ORM, PostgreSQL, Redis / BullMQ, REST & GraphQL, Microservices Design.
+- Cloud & DevOps: AWS (S3), Docker, Vercel / GitHub Actions, CI/CD Pipelines.
+- Security & Protocol: RBAC Enforcement, CSP & Security Headers, AES-256 Encryption, JWT / OAuth2, Bot Mitigation, OWASP Compliance.
+- Enterprise UI/UX: Design System Architecture, Tailwind CSS v4, i18n Multi-locale, Performance Audit, Complex Data Viz, Accessibility (a11y).
+- AI & Automation: AI Agent Prompting, LLM Integration, Automated Workflows, Browser Automation, Scripting (Python/Bash), Process Optimization.
