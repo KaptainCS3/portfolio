@@ -1,0 +1,21 @@
+# Leonard Appelgryn
+
+> Portfolio of Mbi Enow Leonard Appelgryn (KaptainCS3), a Full Stack Software Engineer specializing in Next.js, React and TypeScript, based in Cameroon.
+
+Leonard builds production web and mobile applications: travel booking platforms, secure healthcare imaging and enterprise front ends. The site is a single-page desktop-style portfolio showing his projects, skills, work experience and resume.
+
+## Pages
+
+- [Portfolio home](https://kaptaincs3.dev): Projects, skills, experience, education and resume of Leonard Appelgryn.
+
+## Projects (shown on the home page)
+
+- [Global Bush Travel](https://kaptaincs3.dev): Travel booking platform in Central Africa with 8 booking modules (flights, hotels, transfers, car rentals, airport lounge, e-SIM, insurance, visa), built with Next.js 16, TypeScript, Prisma, PostgreSQL and Redis.
+- [Secure Image System](https://github.com/KaptainCS3/secure-image-management-application): Healthcare image management app with role-based access control and AES-256 encryption (Flutter, Node.js, Express, MySQL).
+
+## Optional
+
+- [Full content for LLMs](https://kaptaincs3.dev/llms-full.txt): Index plus the plain-text content of the site.
+- [Resume (PDF)](https://kaptaincs3.dev/resume.pdf): Leonard's resume.
+- [GitHub](https://github.com/kaptaincs3): Source code and repositories.
+- [LinkedIn](https://linkedin.com/in/leonard-appelgryn): Professional profile.
